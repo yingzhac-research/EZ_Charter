@@ -1,0 +1,49 @@
+{
+  "generated_at": "2025-10-18 09:12:27",
+  "records": [
+    {
+      "timestamp": "2025-10-18 09:11:35",
+      "provider": "openai",
+      "model": "gpt-5-mini",
+      "call_type": "text",
+      "context": "generation",
+      "input_tokens": 247,
+      "output_tokens": 683,
+      "total_tokens": 930,
+      "cost_input_usd": 6.2e-05,
+      "cost_output_usd": 0.001366,
+      "cost_total_usd": 0.001428,
+      "unit_prices_per_1M": {
+        "input_usd": 0.25,
+        "output_usd": 2.0
+      }
+    },
+    {
+      "timestamp": "2025-10-18 09:12:27",
+      "provider": "openai",
+      "model": "gpt-5",
+      "call_type": "image",
+      "context": "reflection",
+      "input_tokens": 1498,
+      "output_tokens": 2326,
+      "total_tokens": 3824,
+      "cost_input_usd": 0.001873,
+      "cost_output_usd": 0.02326,
+      "cost_total_usd": 0.025132,
+      "unit_prices_per_1M": {
+        "input_usd": 1.25,
+        "output_usd": 10.0
+      }
+    }
+  ],
+  "totals": {
+    "input_tokens": 1745,
+    "output_tokens": 3009,
+    "total_tokens": 4754,
+    "cost_input_usd": 0.001934,
+    "cost_output_usd": 0.024626,
+    "cost_total_usd": 0.02656
+  },
+  "pricing_tier": "standard",
+  "currency": "USD"
+}

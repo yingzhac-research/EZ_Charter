@@ -1,0 +1,31 @@
+# Configuration for Chart Generation Workflow
+
+# Model settings
+models:
+  generation:
+    default: "gpt-5-mini"
+    alternatives:
+      - "gpt-3.5-turbo"
+      - "claude-3-haiku"
+  
+  reflection:
+    default: "gpt-5"
+    alternatives:
+      - "claude-3-5-sonnet"
+      - "o1-mini"
+
+# Output settings
+output:
+  charts_dir: "outputs/charts"
+  logs_dir: "outputs/logs"
+  
+# Execution settings
+execution:
+  max_retries: 3
+  timeout_seconds: 30
+
+# Logging
+logging:
+  level: "INFO"
+  file: "outputs/logs/workflow.log"
+

@@ -1,0 +1,8 @@
+anthropic
+ipython
+jupyter
+matplotlib
+openai
+pandas
+Pillow
+python-dotenv
